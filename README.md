@@ -1,5 +1,7 @@
 # Supermarket Query Dashboard
 
+https://github.com/user-attachments/assets/99c2af54-9a23-40cb-b625-ea0c418c6067
+
 This project builds a small supermarket pricing dataset with TinyFish, stores it as a CSV, and lets you query it through a local web dashboard backed by deterministic SQL generation.
 
 Current scope:
